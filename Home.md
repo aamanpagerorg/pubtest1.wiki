@@ -1,1 +1,1 @@
-Welcome to the pubtest1 wiki!
+Welcome to the pubtest1 wiki!  <img src=http://localhost:8000/test.png>
